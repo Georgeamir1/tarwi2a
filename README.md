@@ -1,4 +1,4 @@
-# ترويئة (Tarwi2a)
+# Tarwi2a (ترويئة)
 
 An Arabic food ordering app for an Egyptian restaurant: grills, crepes, pizza and sandwiches. The customer browses the menu, adds items to the cart, checks out, and follows the order. The app also has an admin area for managing the menu, products and orders.
 
